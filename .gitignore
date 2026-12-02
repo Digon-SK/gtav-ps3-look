@@ -1,0 +1,26 @@
+# Never commit game files or anything generated from them (Rockstar Games' copyrighted work)
+work/
+mods/
+*.rpf
+*.fxc
+*.cgx
+*.dds
+*.ytd
+*.ydr
+*.yft
+*.xex
+*.elf
+*.BIN
+*.self
+*.iso
+*.npz
+*.dat
+*.meta
+*.xml
+*.hlsl
+*.asm
+*.bin
+*key*.txt
+# Python
+__pycache__/
+*.pyc
